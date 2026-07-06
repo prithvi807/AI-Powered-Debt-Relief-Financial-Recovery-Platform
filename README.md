@@ -74,5 +74,5 @@ AI-generated negotiation letter using Google GeminiHistory of past settlement an
     Run the development server:
      bash
      npm start
-    Open the app in the browser (usually http://localhost:3000).
+    Open the app in the browser http://localhost:3000/
 
